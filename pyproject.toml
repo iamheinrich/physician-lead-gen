@@ -1,0 +1,31 @@
+[project]
+name = "physician-innovator-lead-gen"
+version = "0.1.0"
+description = "CLI tool to scan Reddit and X for ICP-matching leads"
+requires-python = ">=3.11"
+dependencies = [
+    "praw",
+    "httpx",
+    "pyyaml",
+    "python-dotenv",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["scrapers"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"main.py" = "main.py"
+"models.py" = "models.py"
+"config.py" = "config.py"
+"analyzer.py" = "analyzer.py"
+"reporter.py" = "reporter.py"
+"cache.py" = "cache.py"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]

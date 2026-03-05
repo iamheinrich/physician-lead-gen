@@ -1,0 +1,67 @@
+icp:
+  name: "Physician Innovator"
+  description: |
+    A physician (MD/DO) or healthcare professional who is actively interested in
+    health-tech innovation, digital health tools, AI in medicine, or building
+    side projects / startups. They post about clinical frustrations with existing
+    tools, share ideas for better workflows, or discuss entrepreneurship in medicine.
+  signals:
+    topics:
+      - "digital health"
+      - "health tech"
+      - "clinical workflow"
+      - "AI in medicine"
+      - "medical AI"
+      - "physician burnout"
+      - "EHR frustration"
+      - "healthcare startup"
+      - "medtech"
+      - "clinical decision support"
+    competitor_accounts:
+      - "doloremipsum"
+    role_indicators:
+      - "physician"
+      - "doctor"
+      - "MD"
+      - "DO"
+      - "resident"
+      - "attending"
+      - "hospitalist"
+      - "surgeon"
+      - "clinician"
+    negative_signals:
+      - "selling supplements"
+      - "crypto pump"
+      - "MLM"
+      - "course guru"
+  match_threshold: 7
+
+platforms:
+  reddit:
+    enabled: true
+    subreddits:
+      - "medicine"
+      - "residency"
+      - "healthIT"
+      - "digitalhealth"
+      - "medicalschool"
+    search_queries:
+      - "physician burnout technology"
+      - "EHR workflow frustration"
+      - "healthcare AI startup"
+      - "doctor side project"
+      - "clinical workflow automation"
+    post_limit: 50
+    time_filter: "week"
+    include_comments: true
+  twitter:
+    enabled: false
+    search_queries:
+      - "physician founder"
+      - "doctor startup"
+      - "healthcare AI"
+      - "clinical workflow"
+    max_results: 100
+
+analysis:
+  model: "sonnet"
